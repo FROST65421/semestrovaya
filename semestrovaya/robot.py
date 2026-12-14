@@ -318,22 +318,25 @@ class RobotSimulatorApp:
         self.code.bind("<KeyRelease>", lambda e: self._on_code_change())
         self.code.insert("1.0",
             "# Пример программы\n"
-            "move(2)\n"
+            "jump()\n"
             "turn_right()\n"
-            "move(1)\n"
+            "move(2)\n"
+            "take()\n"
+            "move()\n"
+            "turn_left()\n"
+            "break()\n"
             "paint()\n"
             "move(2)\n"
-            "jump()\n"
-            "stop_paint()\n"
             "turn_right()\n"
-            "move(1)\n"
-            "break()\n"
-            "move(1)\n"
-            "turn_left()\n"
-            "move(1)\n"
+            "jump(2)\n"
+            "turn_left\n"
+            "move(4)\n"
+            "turn_right()\n"
+            "move()\n"
             "take()\n"
-            "turn_right(2)\n"
-            "move(2)\n")
+            "move()\n"
+            "turn_left()\n"
+            "move()\n")
 
         tk.Label(frame, text="Команды:", font=("Arial", 10, "bold")).pack(pady=(5, 2))
         
